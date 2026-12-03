@@ -1,7 +1,12 @@
 # music
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="music — Album-wise music page for drsamonline.github.io/music — streams from SoundCloud, Suno, Flow Music, Newgrounds and Freesound" width="100%">
+</p>
+<!-- visual:end -->
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 
 ![Screenshot](docs/shot.png)
 Album-wise music page for Dr Sohil Momin, served at https://drsamonline.github.io/music/
