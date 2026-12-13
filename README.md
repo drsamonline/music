@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="music — Album-wise music page for drsamonline.github.io/music — streams from SoundCloud, Suno, Flow Music, Newgrounds and Freesound" width="100%">
+  <img src="assets/readme/card.svg" alt="music: Album-wise music page for drsamonline.github.io/music - streams from SoundCloud, Suno, Flow Music, Newgrounds and Freesound" width="100%">
 </p>
 <!-- visual:end -->
 
